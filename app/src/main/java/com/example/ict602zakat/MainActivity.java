@@ -8,7 +8,6 @@ import android.view.MenuItem;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.RadioButton;
-import android.widget.RadioGroup;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -81,8 +80,8 @@ public class MainActivity extends AppCompatActivity {
         } else if (id == R.id.action_share) {
             Intent shareIntent = new Intent(Intent.ACTION_SEND);
             shareIntent.setType("text/plain");
-            shareIntent.putExtra(Intent.EXTRA_SUBJECT, "NisabGold App");
-            shareIntent.putExtra(Intent.EXTRA_TEXT, "Check out the NisabGold App: https://github.com/Harith-Yusri/NisabGold");
+            shareIntent.putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name));
+            shareIntent.putExtra(Intent.EXTRA_TEXT, "Check out the " + getString(R.string.app_name) + ": " + getString(R.string.github_url));
             startActivity(Intent.createChooser(shareIntent, "Share via"));
             return true;
         }

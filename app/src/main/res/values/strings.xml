@@ -16,4 +16,15 @@
     <string name="gold_weight_grams">Gold Weight (Grams)</string>
     <string name="zakat_payable_value">Zakat Payable Value:</string>
     <string name="rm_000">RM 0.00</string>
+    <string name="how_to_use">HOW TO USE</string>
+    <string name="how_to_use_description">1. Enter the total weight of your gold in grams.\n2. Enter the current market price of gold per gram.\n3. Select whether the gold is kept (stored) or worn (as jewelry).\n4. Click \'Calculate Contribution\' to see your Zakat details.</string>
+    <string name="app_logo_desc">App Logo</string>
+    <string name="app_description">NisabGold is a specialized zakat calculator designed to help users estimate their annual gold contributions accurately based on weight thresholds.</string>
+    <string name="developer_details">DEVELOPER DETAILS</string>
+    <string name="dev_name">MOHAMAD HARITH YUSRI BIN MOHD ZAMZANI</string>
+    <string name="dev_id">Student ID: 2025136501</string>
+    <string name="dev_group">Group: RCDCS2515B</string>
+    <string name="dev_programme">Programme: CDCS251</string>
+    <string name="github_url">https://github.com/Harith-Yusri/NisabGold</string>
+    <string name="copyright">© 2026 Mohamad Harith Yusri. All Rights Reserved.</string>
 </resources>
