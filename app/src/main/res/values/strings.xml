@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">NisabGold</string>
+    <string name="zakat_gold_calculator">ZAKAT GOLD CALCULATOR</string>
+    <string name="gold_category_usage">Gold Category / Usage</string>
+    <string name="notice_uruf_threshold_is_85g_for_keep_and_200g_for_wear">*Notice: Uruf threshold is 85g for Keep and 200g for Wear.</string>
+    <string name="keep_stored">Keep (Stored)</string>
+    <string name="calculate_contribution">Calculate Contribution</string>
+    <string name="wear_decorated">Wear (Decorated)</string>
+    <string name="calculation_summary">CALCULATION SUMMARY</string>
+    <string name="total_gold_value">Total Gold Value:</string>
+    <string name="e_g_350_00">e.g. 350.00</string>
+    <string name="e_g_150">e.g. 150</string>
+    <string name="total_zakat_due">TOTAL ZAKAT DUE</string>
+    <string name="rm_0_00">RM 0.00</string>
+    <string name="clear">Clear</string>
+    <string name="gold_weight_grams">Gold Weight (Grams)</string>
+    <string name="zakat_payable_value">Zakat Payable Value:</string>
+    <string name="rm_000">RM 0.00</string>
+</resources>
